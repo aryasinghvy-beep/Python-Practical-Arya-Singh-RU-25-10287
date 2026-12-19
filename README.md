@@ -1,5 +1,7 @@
 # Python-Practical-Arya-Singh-RU-25-10287
-# Python Programming Practical Assignment
+# Python-Practical-Arya-Singh-RU-25-10287
+
+## Python Programming Practical Assignment
 
 | | |
 |---|---|
@@ -24,7 +26,7 @@
 ## Repository Structure
 
 ```
-Python-Practical-<YourName>-<RollNo>/
+Python-Practical-Arya-Singh-RU-25-10287/
 ├── README.md
 ├── Unit_1/   q1_1_number_suite.py, q1_2_text_forensics.py
 ├── Unit_2/   q2_1_retail_billing.py, billing_utils.py (helper module), q2_2_functional_toolkit.py
@@ -46,6 +48,8 @@ Python 3.9 or newer is required (Unit 4.2 uses `ET.indent`).
 # Units 1-4 use only the standard library
 python Unit_1/q1_1_number_suite.py
 python Unit_2/q2_1_retail_billing.py      # keep billing_utils.py in the same folder
+python Unit_2/q2_2_functional_toolkit.py
+python Unit_3/q3_1_banking.py
 python Unit_4/q4_1_log_analyzer.py
 
 # Unit 5 needs third-party packages
