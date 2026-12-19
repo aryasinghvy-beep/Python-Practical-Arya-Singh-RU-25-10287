@@ -1,5 +1,5 @@
 # Python-Practical-Arya-Singh-RU-25-10287
-# Python-Practical-Arya-Singh-RU-25-10287
+
 
 ## Python Programming Practical Assignment
 
